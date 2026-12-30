@@ -1,5 +1,3 @@
-# E-Commerce-Superstore-data--end-to-end-data-analysis
-End-to-end Superstore analytics pipeline (Excel/Power Query, SQL, Pandas, Power BI) tracking $2.30M sales and highlighting losses in Tables &amp; Bookcases.
 # E-Commerce Superstore Analytics (Excel, SQL, Pandas & Power BI)
 
 An end-to-end data analytics portfolio project built on the Superstore dataset, taking data from raw spreadsheets to an executive Power BI dashboard.
